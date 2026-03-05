@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">TrucoScoreBoard</string>
+    <string name="equipe_a">Equipe A</string>
+    <string name="zero">0</string>
+    <string name="_1_ponto">+1 Ponto</string>
+    <string name="_3_pontos">+3 Pontos</string>
+    <string name="equipe_b">Equipe B</string>
+    <string name="reiniciar_partida">Reiniciar Partida</string>
 </resources>
