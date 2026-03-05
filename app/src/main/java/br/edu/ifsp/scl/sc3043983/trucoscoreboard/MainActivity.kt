@@ -14,6 +14,24 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(binding.root)
+
+        setupListeners()
+        updateUI()
+    }
+
+    private fun setupListeners() {
+        binding.btnMaisUmA.setOnClickListener { processPoint(teamA, 1) }
+        binding.btnMaisTresA.setOnClickListener { processPoint(teamA, 3) }
+
+        binding.btnMaisUmB.setOnClickListener { processPoint(teamB, 1) }
+        binding.btnMaisTresB.setOnClickListener { processPoint(teamB, 3) }
+
+        binding.btnReiniciar.setOnClickListener {
+            teamA.reset()
+            teamB.reset()
+            updateUI()
+            setButtonsEnabled(true)
+        }
     }
 
     private fun processPoint(team: TrucoTeam, value: Int) {
