@@ -1,77 +1,103 @@
-<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp"
-    android:gravity="center">
-
-    <TextView
-        android:id="@+id/tvEquipeA"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/equipe_a"
-        android:textSize="24sp" />
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/mid_green"> <TextView
+    android:id="@+id/tvEquipeA"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="EQUIPE A"
+    android:textColor="@color/white"
+    android:textSize="20sp"
+    android:letterSpacing="0.1" />
 
     <TextView
         android:id="@+id/tvPontosA"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/zero"
-        android:textSize="48sp"
+        android:text="0"
+        android:textColor="@color/white"
+        android:textSize="80sp"
         android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/btnMaisUmA"
+    <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/_1_ponto" />
+        android:orientation="horizontal">
 
-    <Button
-        android:id="@+id/btnMaisTresA"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/_3_pontos" />
+        <Button
+            android:id="@+id/btnMaisUmA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+1"
+            android:textColor="@color/mid_green"
+            android:backgroundTint="@color/white" />
+
+        <Button
+            android:id="@+id/btnMaisTresA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="+3"
+            android:textColor="@color/mid_green"
+            android:backgroundTint="@color/white" />
+    </LinearLayout>
 
     <View
         android:layout_width="match_parent"
-        android:layout_height="2dp"
-        android:layout_margin="20dp"
-        android:background="@android:color/darker_gray" />
+        android:layout_height="1dp"
+        android:layout_marginVertical="32dp"
+        android:background="@color/black" />
 
     <TextView
         android:id="@+id/tvEquipeB"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/equipe_b"
-        android:textSize="24sp" />
+        android:text="EQUIPE B"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
 
     <TextView
         android:id="@+id/tvPontosB"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/zero"
-        android:textSize="48sp"
+        android:text="0"
+        android:textColor="@color/white"
+        android:textSize="80sp"
         android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/btnMaisUmB"
+    <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/_1_ponto"  />
+        android:orientation="horizontal">
 
-    <Button
-        android:id="@+id/btnMaisTresB"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/_3_pontos"  />
+        <Button
+            android:id="@+id/btnMaisUmB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+1"
+            android:textColor="@color/mid_green"
+            android:backgroundTint="@color/white" />
+
+        <Button
+            android:id="@+id/btnMaisTresB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="+3"
+            android:textColor="@color/mid_green"
+            android:backgroundTint="@color/white" />
+    </LinearLayout>
 
     <Button
         android:id="@+id/btnReiniciar"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="@string/reiniciar_partida"
-        android:backgroundTint="@android:color/holo_red_light" />
+        android:layout_marginTop="48dp"
+        android:text="REINICIAR PARTIDA"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/alert_red" />
 
 </LinearLayout>
